@@ -4,3 +4,4 @@ docker run -p 8080:8080 -u root \
   --database-type=sqlite \
   --database-url=/authorizer/data/data.db \
   ...
+
